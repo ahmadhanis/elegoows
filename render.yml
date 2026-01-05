@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: elegoo-ws-relay
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DEVICE_TOKEN
+        value: CHANGE_ME_SECURE_TOKEN
